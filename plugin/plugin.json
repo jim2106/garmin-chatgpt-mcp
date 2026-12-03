@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "garmin-chatgpt-mcp",
+  "version": "0.3.0",
+  "description": "Self-hosted read-only Garmin Personal API tools. Bring your own API key and HTTPS server.",
+  "author": {
+    "name": "jim2106"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Garmin Health MCP",
+        "shortDescription": "只读查询睡眠、心率与运动记录",
+        "longDescription": "Read your own Garmin health and activity data through a self-hosted MCP server. Requires your own Garmin Personal API key and private deployment.",
+        "developerName": "jim2106",
+        "category": "Healthcare",
+        "capabilities": [],
+        "defaultPrompt": "查看我最近一周的睡眠、HRV 和运动记录。"
+      }
+    }
+  }
+}

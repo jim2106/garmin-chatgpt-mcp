@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "garmin-health": {
+      "type": "streamable-http",
+      "url": "https://garmin.example.com/garmin/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {"mode": "dcr"},
+            "defaultScopes": ["health:read"]
+          }
+        }
+      }
+    }
+  }
+}

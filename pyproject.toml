@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garmin-chatgpt-mcp"
+version = "0.3.0"
+license = "MIT"
+readme = "README.md"
+authors = [{name = "jim2106"}]
+description = "Private read-only MCP for the official Garmin Connect Personal API"
+requires-python = ">=3.11"
+dependencies = ["mcp==1.30.0", "httpx==0.29.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+garmin-health-mcp = "garmin_health_mcp.server:main"
+garmin-health-check = "garmin_health_mcp.verify:main"
+
+[project.urls]
+Repository = "https://github.com/jim2106/garmin-chatgpt-mcp"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "garmin-health": {
+      "command": "/absolute/path/to/venv/bin/python",
+      "args": [
+        "-m",
+        "garmin_health_mcp.server"
+      ]
+    }
+  }
+}
